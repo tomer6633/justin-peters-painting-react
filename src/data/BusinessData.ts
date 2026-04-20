@@ -1,0 +1,27 @@
+export const business = {
+  name: "Justin Peters Painting",
+  tagline: "Expert Interior & Exterior Painting — London's Old & New Homes.",
+  description: "Established 2014. Independent housepainter serving Old South, Byron, and all of London, Ontario with precision craftsmanship.",
+  phone: "Find us on Instagram",
+  tel: "https://instagram.com/justin_peters_painting",
+  isInstagram: true,
+  address: "Serving Byron, Old South & All of London, ON",
+  neighbourhood: "Byron / Old South, London",
+  hours: "Mon–Sat: By Appointment",
+  rating: "5.0",
+  reviews: "7+",
+  heroImage: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=1600&q=80",
+  services: [
+    { title: "Interior Painting", description: "Flawless interior finishes — walls, ceilings, trim, and cabinets done right.", image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=800&q=80", slug: "interior-painting" },
+    { title: "Exterior Painting", description: "Weather-resistant exterior coatings that protect and beautify your home.", image: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800&q=80", slug: "exterior-painting" },
+    { title: "Heritage Homes", description: "Specialized in London's older and heritage properties — built before 1950.", image: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80", slug: "heritage-homes" },
+    { title: "Drywall Repair", description: "Minor plaster and drywall repair before painting — clean, invisible results.", image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80", slug: "drywall-repair" },
+    { title: "Trim & Millwork", description: "Precise trim, door, and millwork painting for a polished, high-end finish.", image: "https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=800&q=80", slug: "trim-millwork" },
+    { title: "Colour Consulting", description: "Not sure what colour? Get expert guidance on palettes that suit your home.", image: "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800&q=80", slug: "colour-consulting" },
+  ],
+  reviews_list: [
+    { name: "Cynthia H.", text: "Justin painted almost my entire house and I am always so pleased. Crisp lines, quality paint, always super helpful.", stars: 5 },
+    { name: "Mike S.", text: "Working away on our 1920s home in Old South — the results were exceptional. Highly recommended.", stars: 5 },
+    { name: "Rachel B.", text: "Incredible attention to detail on our exterior. Shows up on time and does exactly what he promises.", stars: 5 },
+  ],
+}
